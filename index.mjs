@@ -3425,6 +3425,391 @@ const result = [
     "info": "Niihaman Ulkoilumajan perinteinen puulämmitteinen mökkisauna Niihamajärven rannalla Kaupin ulkoilureittien varrella. Yleinen saunavuoro ti, ke ja to klo 16-19, hinta 8 € saunojalta, ei ennakkovarausta. Sauna on sekasauna ja toteutetaan uimapukusaunana. Saunasta pääsee uimaan Niihamajärveen kesäisin ja talvella avantoon. Saunapassi: joka kymmenennellä käynnillä saunavuoro ilmaiseksi. Yksityinen saunavuoro 160 €/2 h, 210 €/3 h ja 260 €/4 h (aukoiloaikojen ulkopuolella +80 €/alkava tunti). Majan kahvila on avoinna ma-pe klo 11-19 ja la-su klo 10-18.",
     "kiosk": true,
     "restaurant": false
+  },
+  {
+    "id": "b1fac751-720b-4d5b-b238-0ff75332ecbf",
+    "name": "Mansen sauna",
+    "streetAddress": "Eteläpuisto 3",
+    "postalCode": "33200",
+    "city": "Tampere",
+    "latitude": 61.49,
+    "longitude": 23.7534,
+    "openingHours": [
+      {
+        "id": "e18867c7-5212-4aae-8907-89a3c8841c65",
+        "weekday": "TUESDAY",
+        "openingTime": "15:00:00",
+        "closingTime": "20:30:00",
+        "prices": [
+          {
+            "id": "b47b87d7-f989-4f65-9d2a-1995d7174f3d",
+            "priceType": "ADULT",
+            "price": 10.9
+          },
+          {
+            "id": "38f9f11a-91a5-4618-9f6d-a86fb993a0bc",
+            "priceType": "CHILD",
+            "price": 5.9
+          },
+          {
+            "id": "bb6854f4-797e-42ca-a3d6-3a67657dbc33",
+            "priceType": "STUDENT",
+            "price": 8.9
+          },
+          {
+            "id": "724d3240-bedd-4036-bf75-e6ff632ce3c9",
+            "priceType": "PENSIONER",
+            "price": 8.9
+          },
+          {
+            "id": "50eed553-e5d4-43c3-af3a-dbbfde7f45bc",
+            "priceType": "CONSRIPT",
+            "price": 8.9
+          },
+          {
+            "id": "5a435923-e1b9-4772-b52d-c79296b51662",
+            "priceType": "UNEMPLOYED",
+            "price": 5.9
+          }
+        ]
+      },
+      {
+        "id": "a3d52881-c775-434c-8238-d9f223b04b03",
+        "weekday": "WEDNESDAY",
+        "openingTime": "15:00:00",
+        "closingTime": "20:30:00",
+        "prices": [
+          {
+            "id": "6e87d5f0-c88a-43d2-a9d3-70957c470b22",
+            "priceType": "ADULT",
+            "price": 10.9
+          },
+          {
+            "id": "b25c2172-91c6-4a33-bd1c-fb260eafc028",
+            "priceType": "CHILD",
+            "price": 5.9
+          },
+          {
+            "id": "aa6c06aa-dbfa-485f-bf89-92f30bd2b559",
+            "priceType": "STUDENT",
+            "price": 8.9
+          },
+          {
+            "id": "e6a4821b-da2d-487d-9677-12f2efa53dba",
+            "priceType": "PENSIONER",
+            "price": 8.9
+          },
+          {
+            "id": "e6c293d9-5efc-49e3-b372-37c1d65eb5e6",
+            "priceType": "CONSRIPT",
+            "price": 8.9
+          },
+          {
+            "id": "27aed160-944f-40fa-afba-c9d885994778",
+            "priceType": "UNEMPLOYED",
+            "price": 5.9
+          }
+        ]
+      },
+      {
+        "id": "405f5f67-b810-41af-b478-f81b497d76e1",
+        "weekday": "THURSDAY",
+        "openingTime": "15:00:00",
+        "closingTime": "20:30:00",
+        "prices": [
+          {
+            "id": "531b36cf-8825-4115-8310-69842acce1e7",
+            "priceType": "ADULT",
+            "price": 10.9
+          },
+          {
+            "id": "5543212f-3721-4eed-8c7b-597fa7caf556",
+            "priceType": "CHILD",
+            "price": 5.9
+          },
+          {
+            "id": "67e78cf7-0c77-4b71-a946-68112e358e3b",
+            "priceType": "STUDENT",
+            "price": 8.9
+          },
+          {
+            "id": "d668395e-05ff-41cf-86e3-1e6d94e17c3a",
+            "priceType": "PENSIONER",
+            "price": 8.9
+          },
+          {
+            "id": "046d1b22-8929-4390-964d-c9bed1838aea",
+            "priceType": "CONSRIPT",
+            "price": 8.9
+          },
+          {
+            "id": "e71ddff1-e655-44de-a584-2ccec175445c",
+            "priceType": "UNEMPLOYED",
+            "price": 5.9
+          }
+        ]
+      },
+      {
+        "id": "682f2e3c-05c2-428f-beba-30ec88e7d603",
+        "weekday": "FRIDAY",
+        "openingTime": "15:00:00",
+        "closingTime": "20:30:00",
+        "prices": [
+          {
+            "id": "e4124fc3-6afc-4aa7-8db3-c82c2e83e6cf",
+            "priceType": "ADULT",
+            "price": 10.9
+          },
+          {
+            "id": "5f32bb37-f127-4295-98dd-5ae28dc3e57f",
+            "priceType": "CHILD",
+            "price": 5.9
+          },
+          {
+            "id": "179c1775-11ba-4a68-b690-bc431d3689e7",
+            "priceType": "STUDENT",
+            "price": 8.9
+          },
+          {
+            "id": "65c2b162-08d8-444e-a31c-1f7777ed1df3",
+            "priceType": "PENSIONER",
+            "price": 8.9
+          },
+          {
+            "id": "b9613929-4a45-4d5b-bd14-0619883890b6",
+            "priceType": "CONSRIPT",
+            "price": 8.9
+          },
+          {
+            "id": "cff2cd18-0e3a-4244-8f5b-60b942ea0583",
+            "priceType": "UNEMPLOYED",
+            "price": 5.9
+          }
+        ]
+      },
+      {
+        "id": "2dc0bb28-b5cf-4088-a5b3-2915b96fa10b",
+        "weekday": "SATURDAY",
+        "openingTime": "12:00:00",
+        "closingTime": "20:30:00",
+        "prices": [
+          {
+            "id": "a01c9bb2-270e-4243-bc20-35e69fb9fb5a",
+            "priceType": "ADULT",
+            "price": 10.9
+          },
+          {
+            "id": "a275c430-ccd5-43e3-aeb3-9ad03820cfc7",
+            "priceType": "CHILD",
+            "price": 5.9
+          },
+          {
+            "id": "21ea191c-e343-4f23-b81b-20d5ac94ef7f",
+            "priceType": "STUDENT",
+            "price": 8.9
+          },
+          {
+            "id": "c0c529af-3008-4603-ba8d-0a1a60deac43",
+            "priceType": "PENSIONER",
+            "price": 8.9
+          },
+          {
+            "id": "0140f1f7-39c4-437a-997c-f4497894cca2",
+            "priceType": "CONSRIPT",
+            "price": 8.9
+          },
+          {
+            "id": "1406c664-8527-4f48-9e7c-3b5238ed8119",
+            "priceType": "UNEMPLOYED",
+            "price": 5.9
+          }
+        ]
+      },
+      {
+        "id": "fad543d0-d040-4535-95e3-49e89857716e",
+        "weekday": "SUNDAY",
+        "openingTime": "12:00:00",
+        "closingTime": "20:30:00",
+        "prices": [
+          {
+            "id": "5db6e88f-1f3c-4bca-8c51-3076f7260d87",
+            "priceType": "ADULT",
+            "price": 10.9
+          },
+          {
+            "id": "f9fa04bd-feee-428a-9832-9075d47d6e45",
+            "priceType": "CHILD",
+            "price": 5.9
+          },
+          {
+            "id": "25dac3c2-7a9f-41db-add0-d58650688933",
+            "priceType": "STUDENT",
+            "price": 8.9
+          },
+          {
+            "id": "86a5f5d8-349b-420d-9ca1-e3ea9066bd64",
+            "priceType": "PENSIONER",
+            "price": 8.9
+          },
+          {
+            "id": "14115354-e2d3-4589-b90a-63e3b4606a10",
+            "priceType": "CONSRIPT",
+            "price": 8.9
+          },
+          {
+            "id": "52ecfceb-07a1-4c33-b1b3-4f62497dd858",
+            "priceType": "UNEMPLOYED",
+            "price": 5.9
+          }
+        ]
+      }
+    ],
+    "phone": "+358 40 257 1838",
+    "webPage": "https://saunateltat.com/julkinen-sauna-tampere/",
+    "info": "Suomen Saunatelttojen yleinen sauna Tampereen Eteläpuistossa, avattu 7.11.2026. Neljä eriteemaista puulämmitteistä saunatelttaa (Harmony, Aroma, The Sauna Boss ja Chatty) sekä saunakontti; pukuhuoneet, suihkut ja wc-tilat erikseen miehille ja naisille. Kioskista saa juomat, siivet, makkarat ja saunatuotteet. Saunotaan uima-asussa ja paikalla on 45 saunapaikkaa. Vuoro suositellaan varaamaan etukäteen, mutta ilman varaustakin voi tulla, jos kalenterissa on tilaa; lipunmyynti päättyy 45 minuuttia ennen sulkemista. Aukiolo: ti-pe klo 15-20.30 ja la-su klo 12-20.30, maanantaisin suljettu. Hinnat: aikuiset 10,90 €, opiskelijat, varusmiehet ja eläkeläiset 8,90 €, lapset alle 18 v. ja työttömät 5,90 €, kymppikortti 69 € (voimassa 6 kk), yksityisvuoro alkaen 99 €/sauna. Poikkeus: 21.12.2026-3.1.2027 vain yksityisvaraukset. Toiminnan on suunniteltu jatkuvan maaliskuun 2027 loppuun asti.",
+    "kiosk": true,
+    "restaurant": false,
+    "isNew": true
+  },
+  {
+    "id": "0aef1e1c-2867-4799-8ac9-f7eb17dd303c",
+    "name": "Villa Vihta",
+    "streetAddress": "Toivolansaarentie 3",
+    "postalCode": "39500",
+    "city": "Ikaalinen",
+    "latitude": 61.7784529,
+    "longitude": 23.0436179,
+    "openingHours": [
+      {
+        "id": "024661d2-a291-403f-8f84-a8f57a231883",
+        "weekday": "TUESDAY",
+        "openingTime": "17:00:00",
+        "closingTime": "20:00:00",
+        "prices": [
+          {
+            "id": "63df992a-d694-49a2-8abc-d917e8823346",
+            "priceType": "ADULT",
+            "price": 9
+          },
+          {
+            "id": "5a627065-4666-4c27-b632-d7e7a5d0a872",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "819a50fa-6b05-41a8-ba28-2f0d1a38327b",
+        "weekday": "THURSDAY",
+        "openingTime": "17:00:00",
+        "closingTime": "20:00:00",
+        "prices": [
+          {
+            "id": "79f86524-bb36-4492-b57b-df61aba1d1b6",
+            "priceType": "ADULT",
+            "price": 9
+          },
+          {
+            "id": "04db9419-0bf6-498e-99fb-5de4c1a6dd7b",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "d64a8c3c-c95a-46e3-a764-bcedc265630e",
+        "weekday": "SUNDAY",
+        "openingTime": "17:00:00",
+        "closingTime": "20:00:00",
+        "prices": [
+          {
+            "id": "89e60b88-d11d-4c15-b584-17faa1c663ee",
+            "priceType": "ADULT",
+            "price": 9
+          },
+          {
+            "id": "6a044f7d-2e42-4e41-a28c-905fafb47e6d",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      }
+    ],
+    "phone": "",
+    "webPage": "https://www.saunafestivaalit.fi/villa-vihta/yleiset-vuorot",
+    "info": "Saunaseura Löylynlyöjät ry:n ylläpitämä puulämmitteinen yhteissauna Kyrösjärven rannalla Toivolansaaren leirialueella Ikaalisissa. Yleiset saunavuorot tiistaisin, torstaisin ja sunnuntaisin klo 17-20; kassa sulkeutuu klo 19.30, siirtyminen pukuhuoneisiin klo 19.45 ja poistuminen klo 20. Sekasauna (uimapuku), naisille ja miehille omat pukuhuone- ja suihkutilat, esteetön wc. Avanto on käytössä vain yleisillä ja yksityisillä vuoroilla. Hinnat 1.1.2027 alkaen: aikuinen 9 €, lapset 7-14 v. 5 €, 10 kerran kortti aikuinen 75 €, vuosikortti aikuinen 400 € ja lapsi 200 € (vuoden 2026 loppuun: aikuinen 8 €, lapset 10-14 v. 4 €, 10 kerran kortti lapsi 35 €, vuosikortti lapsi 185 €). Maksuvälineinä käteinen, yleisimmät pankkikortit, MobilePay/Vipps, ePassi ja Edenred. Yleiset vuorot peruttu 24.12.2026-3.1.2027. Tiedustelut: loylynlyojat.ikaalinen(at)gmail.com.",
+    "kiosk": false,
+    "restaurant": false
+  },
+  {
+    "id": "1a09263e-6c73-4754-8dc7-b19728337510",
+    "name": "Toijalan sataman talvisauna",
+    "streetAddress": "Kangassaarentie 14",
+    "postalCode": "37800",
+    "city": "Akaa",
+    "latitude": 61.1918948,
+    "longitude": 23.9026902,
+    "openingHours": [
+      {
+        "id": "81a43b04-e600-4de4-975d-ef8f2c8b9831",
+        "weekday": "MONDAY",
+        "openingTime": "16:00:00",
+        "closingTime": "22:00:00",
+        "prices": [
+          {
+            "id": "021e1db2-58d0-4371-a0b8-a8d53b55e2dd",
+            "priceType": "ADULT",
+            "price": 10
+          },
+          {
+            "id": "ae5c52b3-351a-4410-aaec-3433fb211e92",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "dbcaed09-12aa-4f88-bc49-14745fb5f82f",
+        "weekday": "WEDNESDAY",
+        "openingTime": "16:00:00",
+        "closingTime": "22:00:00",
+        "prices": [
+          {
+            "id": "416b2403-5e42-454b-b9ea-d4ae3c74f43b",
+            "priceType": "ADULT",
+            "price": 10
+          },
+          {
+            "id": "9aebe90c-81ed-49d3-96c9-794d1045fd2d",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "68e45ecf-392a-4556-bc87-0f06e0a88aea",
+        "weekday": "FRIDAY",
+        "openingTime": "16:00:00",
+        "closingTime": "22:00:00",
+        "prices": [
+          {
+            "id": "8579a6d8-fd12-48fe-926e-7fc765ffbc9c",
+            "priceType": "ADULT",
+            "price": 10
+          },
+          {
+            "id": "8d89cc7c-7b41-437e-8892-a95593e3ed11",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      }
+    ],
+    "phone": "+358 400 881 999",
+    "webPage": "https://gopark.fi/talvisauna/",
+    "info": "Elämyspuisto GoParkin ylläpitämä Toijalan sataman talvisauna ja avanto Vanajaveden rannalla Akaassa. Talvikausi kestää lokakuusta huhtikuuhun; kevätkaudella 4.1.-31.3.2027 saunotaan maanantaisin, keskiviikkoisin ja perjantaisin klo 16-22: naisten ja miesten erilliset sähkösaunat klo 16-19 sekä puusauna Jussi (n. 25 hlö, yhteiskäyttö uima-asussa) klo 17-22. Kertakäynti 10 € (alle 15 v. 5 €), 10-kortti 90 € ja kevätkauden kausikortti 190 € (alle 15 v. 129 €); kertakäynti maksetaan pukuhuoneen rannekeautomaattiin pankki- tai luottokortilla (myös Apple Pay ja Google Pay), kausikortit ja 10-kortit myös verkkokaupasta. Liikuntaeduilla (ePassi, Smartum ym.) maksaminen sopimalla WhatsApp-viestillä numeroon 040 088 1999. Joulun ja vuodenvaihteen poikkeusajat: ma 21.12. ja ma 28.12. klo 18-21, to 31.12. klo 18-22 sekä la 2.1.2027 klo 18-21, jolloin lämpimänä on vain Jussi-puusauna. Kesäisin samalla rannalla toimii GoParkin saunakylä: kesäkaudella ma-to klo 16-19, pe-su klo 13-19 ja keskiviikkoisin aamusauna klo 6-9; rantasaunojen päivämaksu 6 € (alle kouluikäinen 3 €), kesäkausikortti 70 € (alle kouluikäinen 35 €) ja 10 kerran kortti 55 €. Alueella on lisäksi Rantaravintola, vesipuisto, minigolf, padel-kentät ja caravan-alue. Varaukset ja lisätiedot: 0400 881 999, info@gopark.fi. Saunat sijaitsevat Toijalan satamassa 1 km:n päässä valtatie 3:n rampista, n. 35 km Tampereelta.",
+    "kiosk": false,
+    "restaurant": false
   }
 
 ]
