@@ -146,21 +146,6 @@ const result = [
           {
             "id": "9991917b-29ee-4665-88fd-454c7606bc18",
             "priceType": "ADULT",
-            "price": 15
-          },
-          {
-            "id": "fbdb2464-1e52-4dee-b8ab-b23c66b3cb96",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "7b320a5d-8f35-474c-9cba-13eda542d735",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "d4d5b591-857a-4f89-8c58-d289427a2eb2",
-            "priceType": "CONSRIPT",
             "price": 13
           }
         ]
@@ -175,21 +160,6 @@ const result = [
             "id": "0f1a2b3c-4d5e-6f7a-8b9c-0d1e2f3a4b5c",
             "priceType": "ADULT",
             "price": 15
-          },
-          {
-            "id": "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9a0b1c",
-            "priceType": "CONSRIPT",
-            "price": 13
           }
         ]
       },
@@ -202,21 +172,6 @@ const result = [
           {
             "id": "e3828852-f6d8-457f-a4d0-f8f9d9038582",
             "priceType": "ADULT",
-            "price": 15
-          },
-          {
-            "id": "37648c4d-5883-49b6-b70f-d5d22cbde3cb",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "29ac40a1-769e-44d4-9dde-61fb991c8622",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "258fe6f2-8e9f-4fe5-bde4-ba94cb926d2f",
-            "priceType": "CONSRIPT",
             "price": 13
           }
         ]
@@ -231,21 +186,6 @@ const result = [
             "id": "da7b7899-fb66-4d02-82d3-13cc73861da1",
             "priceType": "ADULT",
             "price": 15
-          },
-          {
-            "id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f",
-            "priceType": "CONSRIPT",
-            "price": 13
           }
         ]
       },
@@ -258,21 +198,6 @@ const result = [
           {
             "id": "07704794-aee2-4cc8-8f02-e15921e9285b",
             "priceType": "ADULT",
-            "price": 15
-          },
-          {
-            "id": "df363d3a-ab52-46bf-838a-872a8beb706b",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "6baa75e6-5a63-42fd-bd75-64d7a8bfefd6",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "ced7887a-9595-42f6-8438-1d4675cf310f",
-            "priceType": "CONSRIPT",
             "price": 13
           }
         ]
@@ -287,21 +212,6 @@ const result = [
             "id": "4540098d-5e05-4959-8843-5e1eb1450ff3",
             "priceType": "ADULT",
             "price": 15
-          },
-          {
-            "id": "0d1e2f3a-4b5c-6d7e-8f9a-0b1c2d3e4f5a",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "1e2f3a4b-5c6d-7e8f-9a0b-1c2d3e4f5a6b",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "2f3a4b5c-6d7e-8f9a-0b1c-2d3e4f5a6b7c",
-            "priceType": "CONSRIPT",
-            "price": 13
           }
         ]
       },
@@ -314,21 +224,6 @@ const result = [
           {
             "id": "e30259e8-8944-4a78-9e1d-ae7cd161f3b0",
             "priceType": "ADULT",
-            "price": 15
-          },
-          {
-            "id": "26e8b0a6-9db2-48a8-9ee3-4cb625f576a8",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "1f8b643d-3970-4a60-8ca1-7157cb59937f",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "056a5ba0-a502-4873-8933-34835e54afec",
-            "priceType": "CONSRIPT",
             "price": 13
           }
         ]
@@ -343,21 +238,6 @@ const result = [
             "id": "6764f911-9d3f-4291-b9ac-eb54cf9f5844",
             "priceType": "ADULT",
             "price": 15
-          },
-          {
-            "id": "3a4b5c6d-7e8f-9a0b-1c2d-3e4f5a6b7c8d",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "4b5c6d7e-8f9a-0b1c-2d3e-4f5a6b7c8d9e",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "5c6d7e8f-9a0b-1c2d-3e4f-5a6b7c8d9e0f",
-            "priceType": "CONSRIPT",
-            "price": 13
           }
         ]
       },
@@ -371,21 +251,6 @@ const result = [
             "id": "10eee2f8-b113-407f-b33a-b877e6aa38ee",
             "priceType": "ADULT",
             "price": 15
-          },
-          {
-            "id": "6d7e8f9a-0b1c-2d3e-4f5a-6b7c8d9e0f1a",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "7e8f9a0b-1c2d-3e4f-5a6b-7c8d9e0f1a2b",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "8f9a0b1c-2d3e-4f5a-6b7c-8d9e0f1a2b3c",
-            "priceType": "CONSRIPT",
-            "price": 13
           }
         ]
       },
@@ -399,28 +264,13 @@ const result = [
             "id": "4581568b-8fec-4bdb-a363-9aa64ba5c104",
             "priceType": "ADULT",
             "price": 15
-          },
-          {
-            "id": "9a0b1c2d-3e4f-5a6b-7c8d-9e0f1a2b3c4d",
-            "priceType": "STUDENT",
-            "price": 13
-          },
-          {
-            "id": "0b1c2d3e-4f5a-6b7c-8d9e-0f1a2b3c4d5e",
-            "priceType": "PENSIONER",
-            "price": 13
-          },
-          {
-            "id": "1c2d3e4f-5a6b-7c8d-9e0f-1a2b3c4d5e6f",
-            "priceType": "CONSRIPT",
-            "price": 13
           }
         ]
       }
     ],
     "phone": "+358 44 249 3834",
     "webPage": "https://www.flousauna.fi/",
-    "info": "Yleinen sauna palvelee aina, kun saunoilla ei ole yksityistilaisuutta – tarkistathan poikkeusaukioloajat verkkosivuilta. Talvikausi 4.9.2026 alkaen Pyynikillä (Jalkasaarentie 7). Saunalippu 15 €, arkiaamusaunan lippu (ti-pe klo 8-12) 13 €, 5 kerran kortti 60 €, kuukausipassi 80 €. Pyyhkeen voi vuokrata 5 €. Yksityistilaisuudet sulkevat yleisen saunan klo 16-22: 19.11., 26.11., 27.11. ja 4.12.2026.",
+    "info": "Yleinen sauna palvelee aina, kun saunoilla ei ole yksityistilaisuutta – tarkistathan poikkeusaukioloajat verkkosivuilta. Talvikausi Pyynikillä (Jalkasaarentie 7). Saunalippu 15 €, arkiaamusaunan lippu (ti-pe klo 8-12) 13 €, 5 kerran kortti 60 €, kuukausipassi 80 € (voimassa 1.10.2026-18.4.2027). Pyyhkeen voi vuokrata 5 €. Käteinen ei käy. Aamupala ti-pe klo 8-11: aamupala & sauna 19 €, aamupala 8 € (saunojille 6 €); la-su klo 8-11 aamupala & sauna 25 € (aamupala 15 €, saunojille 13 €) sekä brunssi & sauna klo 12-15 30 €. Joulun ja uudenvuoden aika: 24.12., 25.12., 26.12., 31.12. ja 1.1. avoinna normaalisti.",
     "kiosk": true,
     "restaurant": true
   },
@@ -702,7 +552,7 @@ const result = [
     ],
     "phone": "+358 40 590 0539",
     "webPage": "https://www.kaukajarvensauna.fi/",
-    "info": "Vanha sauna ma-su klo 12.00-21.15 (pukuhuoneista poistuminen klo 21.30). Uusi sauna arkisin klo 16.00-21.00, la & su klo 12.00-21.00 (pukuhuoneista poistuminen klo 21.15). Aamusaunat ovat poistuneet valikoimasta. Hiljaiset tunnit: ma & ke klo 17.00-18.00 (vanhat saunat), la & su klo 16.00-17.00 (uusi sauna). Huomioithan liikennemerkit parkkeeramisesta. Hinnasto: aikuinen 12 €, eläkeläinen, opiskelija, työtön ja varusmies 10 €, lapsi 7-14 v. 6 €, lapsi 1-6 v. 2 €. 10-kortti aikuiset 89 €, alennusryhmät 79 € ja lapset 46 €.",
+    "info": "Vanha sauna ma-su klo 12.00-21.15 (pukuhuoneista poistuminen klo 21.30). Uusi sauna arkisin klo 16.00-21.00, la & su klo 12.00-21.00 (pukuhuoneista poistuminen klo 21.15). Aamusaunat ovat poistuneet valikoimasta. Hiljaiset tunnit: ma & ke klo 17.00-18.00 (vanhat saunat), la & su klo 16.00-17.00 (uusi sauna). Huomioithan liikennemerkit parkkeeramisesta. Hinnasto: aikuinen 12 €, eläkeläinen, opiskelija, työtön ja varusmies 10 €, lapsi 7-14 v. 6 €, lapsi 1-6 v. 2 €. 10-kortti aikuiset 89 €, alennusryhmät 79 € ja lapset 46 €. Maksutavat: käteinen, pankki- ja luottokortti sekä liikuntasetelit ja -mobiilisovellukset (Smartum, ePassi, Edenred). Joulun aika: 31.12.2026 ja 1.1.2027 avoinna normaalisti, mutta punainen päiväkortti ei ole voimassa 1.1.2027.",
     "kiosk": true,
     "restaurant": false
   },
@@ -844,7 +694,7 @@ const result = [
     ],
     "phone": "+358 50 551 7732",
     "webPage": "https://talviuimarit.fi/",
-    "info": "Kertamaksut: aikuiset 13 €, lapset 7-12 v. 5 € sekä Jurttasauna yhteislippu 7 €. Käteinen ei käy. Hiljainen sauna aina aukeamisen yhteydessä klo 12-13 sekä ke & su klo 19-21. Sisäänpääsy päättyy klo 20.30. Joka kuukauden toinen tiistai saunat ovat suljettu huoltopäivän johdosta. Jurttasauna on avoinna ma-pe klo 17-21 ja la-su klo 15-21; Jurttasaunan käynnit maksetaan Kaupinojan kassalle ja asiakkaat käyttävät Kaupinojan pukuhuoneita ja suihkuja. Asiakkaiden pysäköinti tapahtuu ylhäällä olevalla pysäköintialueella. Arkipyhinä sauna on avoinna viikonlopun aukioloaikojen mukaan.",
+    "info": "Kertamaksut: aikuiset 13 €, lapset 7-12 v. 5 € sekä Jurttasauna yhteislippu 7 €. Käteinen ei käy. Hiljainen sauna aina aukeamisen yhteydessä klo 12-13 sekä ke & su klo 19-21. Sisäänpääsy päättyy klo 20.30. Joka kuukauden toinen tiistai saunat ovat suljettu huoltopäivän johdosta. Jurttasauna on avoinna ma-pe klo 17-21 ja la-su klo 15-21; Jurttasaunan käynnit maksetaan Kaupinojan kassalle ja asiakkaat käyttävät Kaupinojan pukuhuoneita ja suihkuja. Asiakkaiden pysäköinti tapahtuu ylhäällä olevalla pysäköintialueella. Arkipyhinä sauna on avoinna viikonlopun aukioloaikojen mukaan. Pikkusauna on aina hiljainen. Joulun ja uudenvuoden poikkeusaukiolot: to 24.12. klo 10-14, pe 25.12. klo 14-18, la 26.12. klo 12-21.15, to 31.12. klo 15-21.15 ja pe 1.1. klo 12-21.15.",
     "kiosk": true,
     "restaurant": false
   },
@@ -1256,7 +1106,7 @@ const result = [
     ],
     "phone": "+358 50 5581818",
     "webPage": "https://pereensaarensauna.fi/",
-    "info": "Aukioloajat 1.8.2026 alkaen: ma-pe klo 14-22, la-su klo 12-22. Uusi hinnasto 1.10.2026 alkaen: kertalippu ma-pe klo 14-17 13 €, ma-pe klo 17-22 15 €, la-su ja pyhäpäivinä 18 €, lapset (5-12 v.) 10 € ja alle 5-vuotiaat veloituksetta. Eläkeläisille, opiskelijoille ja varusmiehille aina 10 % alennus. Saunomisaika 2 h, sauna toimii walk in -periaatteella. Kymppikortti 129 €. Emme vastaanota käteistä.",
+    "info": "Aukioloajat 1.8.2026 alkaen: ma-pe klo 14-22, la-su klo 12-22. Uusi hinnasto 1.10.2026 alkaen: kertalippu ma-pe klo 14-17 13 €, ma-pe klo 17-22 15 €, la-su ja pyhäpäivinä 18 €, lapset (5-12 v.) 10 € ja alle 5-vuotiaat veloituksetta. Eläkeläisille, opiskelijoille ja varusmiehille aina 10 % alennus. Saunomisaika 2 h, sauna toimii walk in -periaatteella. Kymppikortti 129 €. Emme vastaanota käteistä. Sauna on lämpimänä klo 22 asti ja tilat suljetaan klo 22.15. Joulun ja uudenvuoden poikkeusaukiolot: 24.12. klo 8-18, 25.12. klo 12-22, 26.12. klo 12-22, 31.12. klo 12-18 ja 1.1. klo 14-22; kertalippu 18 € joulunpyhinä ja uudenvuodenaattona.",
     "kiosk": true,
     "restaurant": true
   },
@@ -1284,6 +1134,26 @@ const result = [
             "id": "9fa856c3-789a-4bfc-8fac-38059a088331",
             "priceType": "CHILD",
             "price": 4
+          },
+          {
+            "id": "4b2e91d6-e685-4fab-af73-179e1a067272",
+            "priceType": "CONSRIPT",
+            "price": 7
+          },
+          {
+            "id": "b21460db-6b01-4a69-b9da-7c7b21a68a5b",
+            "priceType": "PENSIONER",
+            "price": 7
+          },
+          {
+            "id": "7966f8a8-2f10-4d9c-ac9e-dfa1f25a9e95",
+            "priceType": "STUDENT",
+            "price": 7
+          },
+          {
+            "id": "777fdd49-511e-4b2e-928e-7a98d3c0b2c1",
+            "priceType": "UNEMPLOYED",
+            "price": 7
           }
         ]
       },
@@ -1302,6 +1172,26 @@ const result = [
             "id": "93cb66e2-9397-49f8-ae7f-741076bed826",
             "priceType": "CHILD",
             "price": 4
+          },
+          {
+            "id": "ad2d09c9-7520-46cf-810b-6d096c9622d1",
+            "priceType": "CONSRIPT",
+            "price": 7
+          },
+          {
+            "id": "c572e3fb-400a-4722-b787-ee7334c86ff7",
+            "priceType": "PENSIONER",
+            "price": 7
+          },
+          {
+            "id": "9fa84bf0-df3a-410a-bda0-a6e931abe4f2",
+            "priceType": "STUDENT",
+            "price": 7
+          },
+          {
+            "id": "a7e579a4-94e2-4ef0-81bd-10f033e2fde5",
+            "priceType": "UNEMPLOYED",
+            "price": 7
           }
         ]
       },
@@ -1320,6 +1210,26 @@ const result = [
             "id": "a5fb4f8e-40ed-4a24-b31c-b6c091f648b4",
             "priceType": "CHILD",
             "price": 4
+          },
+          {
+            "id": "fa26903c-170c-4b0c-8774-040c89332a8e",
+            "priceType": "CONSRIPT",
+            "price": 11
+          },
+          {
+            "id": "b5f0095c-2f47-4e27-a76d-13aa62db29f0",
+            "priceType": "PENSIONER",
+            "price": 11
+          },
+          {
+            "id": "bc552131-344b-4248-bb6b-85f2ad8be8f6",
+            "priceType": "STUDENT",
+            "price": 11
+          },
+          {
+            "id": "63c4ce37-8035-4f4a-a256-50444310a453",
+            "priceType": "UNEMPLOYED",
+            "price": 11
           }
         ]
       },
@@ -1338,13 +1248,33 @@ const result = [
             "id": "1e12d660-4f54-40b1-ab6c-f53970580c58",
             "priceType": "CHILD",
             "price": 4
+          },
+          {
+            "id": "9f443b0f-6934-4c78-8cff-274b3660c842",
+            "priceType": "CONSRIPT",
+            "price": 11
+          },
+          {
+            "id": "ad1c9368-cfe8-4ba0-8b49-33ac2cdf0f10",
+            "priceType": "PENSIONER",
+            "price": 11
+          },
+          {
+            "id": "13ffe741-02df-4e6f-8814-2c31c3676071",
+            "priceType": "STUDENT",
+            "price": 11
+          },
+          {
+            "id": "2d5afe21-ed56-4328-9938-8baf09f93bd5",
+            "priceType": "UNEMPLOYED",
+            "price": 11
           }
         ]
       }
     ],
     "phone": "+358 40 776 5198",
     "webPage": "https://www.rajaportinsauna.fi/",
-    "info": "Suomen vanhin yleinen sauna, toiminnassa vuodesta 1906. Ei pulahdusmahdollisuutta. Kahvio. Pääsymaksut: ma & ke 8 €, pe & la 12 €, lapset (6-15 v.) 4 € ja alle 6-vuotiaat ilmaiseksi. Rajaportin sekasauna torstaisin klo 16-23 (saunamaksu 8 €) noin kaksi kertaa kuukaudessa – tarkista päivät saunan verkkosivuilta. Hiljainen sauna kuukauden viimeisenä keskiviikkona.",
+    "info": "Suomen vanhin yleinen sauna, toiminnassa vuodesta 1906. Ei pulahdusmahdollisuutta. Kahvio. Pääsymaksut: ma & ke 8 €, pe & la 12 €, lapset (6-15 v.) 4 € ja alle 6-vuotiaat ilmaiseksi; eläkeläisille, opiskelijoille, työttömille, varusmiehille ja vanhempainvapaalla oleville 7 € / 11 €. 10 ruksin sarjakortti aikuiset 55 € (alennusryhmät 40 €) ja lapset 30 €. Kertamaksun voi maksaa myös ePassilla. Kahvila ma & ke klo 15.30-23 ja pe & la klo 13.30-23. Rajaportin sekasauna torstaisin klo 16-23 (saunamaksu 8 €) noin kaksi kertaa kuukaudessa – seuraavat 31.12.2026, 14.1.2027 ja 28.1.2027; tarkista päivät saunan verkkosivuilta. Hiljainen sauna kuukauden viimeisenä keskiviikkona. Joulun ja uudenvuoden erikoispäivät: to 24.12. klo 12-18, pe 25.12. suljettu, la 26.12. klo 14-22, to 31.12. klo 16-23 ja pe 1.1. klo 14-22.",
     "kiosk": true,
     "restaurant": true
   },
@@ -1534,7 +1464,7 @@ const result = [
     ],
     "phone": "+358 50 5170559",
     "webPage": "https://www.saunaravintolakuuma.fi",
-    "info": "Aamusauna & aamiainen palasivat kesätauolta 13.10.2026. Saunavuoron pituus 1,5 h ja saunavuoro 19 €. Lapset alle 7 v. veloituksetta ja alle 12 v. puoleen hintaan. Pyyhkeitä, uikkareita ja saunatossuja vuokrattavana (pyyhe 4 €, uimapuku ja saunatossut 3 €). Joulusauna jouluaattona 24.12.",
+    "info": "Aamusaunat ja aamiainen palasivat kesätauolta 13.10.2026 ja aamusaunat jatkuvat pitkälle kevääseen 2027: tiistaista perjantaihin kolmessa vuorossa klo 6.00-7.30, 7.30-9.00 ja 9.00-10.30, aamiainen klo 6.30-10.45. Kymppikortin haltijat varaavat saunavuoron koodilla 10KORTTI. Saunavuoron pituus 1,5 h ja saunavuoro 19 €. Lapset alle 7 v. veloituksetta ja alle 12 v. puoleen hintaan. Pyyhkeitä, uikkareita ja saunatossuja vuokrattavana (pyyhe 4 €, uimapuku ja saunatossut 3 €). Joulun ja uudenvuoden poikkeusaukiolot: 24.12. joulusauna klo 7-16 (ravintola suljettu), 25.12. suljettu, 26.12. klo 12-23, 31.12. aamusaunat klo 6-10.30 ja saunat klo 11-24, 1.1. ja 6.1. klo 12-21.",
     "kiosk": false,
     "restaurant": true
   },
@@ -1800,9 +1730,9 @@ const result = [
         ]
       }
     ],
-    "phone": null,
+    "phone": "044 2721403",
     "webPage": "https://lielahdenkipina.fi/suomensaarensauna/",
-    "info": "Talviuintikausi 1.9.-30.4.: ma & ke klo 16-20, pe klo 16-21, la klo 14-18 ja su klo 15-19. Kesäuintikausi 1.5.-31.8.: ma, ke & pe klo 17-21, la klo 15-18 ja su suljettu. Saunalle tulee vain järvivesi, joka on hyvä huomioida ottamalla mukaan vettä juotavaksi. Kahvio. Käteinen ei käy. Saunomisaika on 1,5 tuntia.",
+    "info": "Talviuintikausi 1.9.-30.4.: ma & ke klo 16-20, pe klo 16-21, la klo 14-18 ja su klo 15-19. Kesäuintikausi 1.5.-31.8.: ma, ke & pe klo 17-21, la klo 15-18 ja su suljettu. Saunalle tulee vain järvivesi, joka on hyvä huomioida ottamalla mukaan vettä juotavaksi. Kahvio. Käteinen ei käy. Saunomisaika on 1,5 tuntia. Hinnasto: aikuiset (yli 16 v.) 11 €, yli 65-vuotiaat ja opiskelijat 8 €, lapset (6-15 v.) 5 €; 10 kerran sarjalippu aikuiset 70 € ja yli 65-vuotiaat 55 €. Maksutavat: kortti, Edenred ja ePassi. Joulun aika: to 24.12. klo 8-12, pe-la 25.-26.12. suljettu ja pe 1.1. suljettu. Saunan tilausvuokra yksityistilaisuuksiin 80 €/h (1.1.2027 alkaen 100 €/h), tiedustelut ja varaukset p. 044 2721403.",
     "kiosk": true,
     "restaurant": false
   },
@@ -1926,7 +1856,7 @@ const result = [
     ],
     "phone": "",
     "webPage": "https://www.nokiantalviuimarit.net/",
-    "info": "Talviajan aukioloajat 7.9.2026 alkaen: ti ja to klo 13-23, ke, la ja su klo 13-22.30. Ti ja to klo 13-15 on naisten vuoro. Kuumat löylyt ke klo 21-22.30 ja to klo 22-23. Perjantain savusauna klo 17-23.30 on tarkoitettu jäsenelle ja yhdelle vieraalle. Kertamaksu aikuiset 8 € ja alle 15-vuotiaat 2 €. Maksu tasarahalla lippaaseen tai MobilePaylla.",
+    "info": "Talviajan aukioloajat 7.9.2026 alkaen: ti ja to klo 13-23, ke, la ja su klo 13-22.30. Ti ja to klo 13-15 on naisten vuoro. Perjantaisin ei sähkösauna lämpiä. Kuumat löylyt ke klo 21-22.30 ja to klo 22-23. Perjantain savusauna klo 17-23.30 on tarkoitettu jäsenelle ja yhdelle vieraalle. Kertamaksu aikuiset 8 € ja alle 15-vuotiaat 2 €. Maksu tasarahalla lippaaseen tai MobilePaylla. Joulun ja uudenvuoden aika: sähkösauna lämmin 24.12. ja 31.12. klo 12-23, joulupäivänä 25.12. ja uudenvuodenpäivänä 1.1. suljettu. Saunaa ei vuokrata yksityistilaisuuksiin.",
     "kiosk": false,
     "restaurant": false
   },
@@ -2140,7 +2070,7 @@ const result = [
     ],
     "phone": "+358 400 243 559",
     "webPage": "https://juttusauna.fi/suolijarven-sauna/",
-    "info": "Sauna on nyt auki joka päivä lukuun ottamatta maanantaita: ti, ke, to ja pe klo 16.25-20.45, la klo 13.25-17.45 ja su klo 13.25-18.45. Aukioloaika on jaettu tunnin vuoroihin ja laudepaikan voi varata varauskalenterista. Pukutilat ovat Suolijärven ulkoilumajalla noin 100 metrin päässä saunoilta. Maksu kortilla, MobilePaylla tai liikuntaeduilla, emme vastaanota käteistä. Normaali saunamaksu 8 €, opiskelijat, eläkeläiset ja työttömät 7 €, juniorit (1-14 v.) 5 €. Viikonloppuisin Kuikka kafe Suolijärven majalla on auki la ja su klo 12-17.",
+    "info": "Sauna on nyt auki joka päivä lukuun ottamatta maanantaita: ti, ke, to ja pe klo 16.25-20.45, la klo 13.25-17.45 ja su klo 13.25-18.45. Aukioloaika on jaettu tunnin vuoroihin ja laudepaikan voi varata varauskalenterista. Pukutilat ovat Suolijärven ulkoilumajalla noin 100 metrin päässä saunoilta. Maksu kortilla, MobilePaylla tai liikuntaeduilla, emme vastaanota käteistä. Normaali saunamaksu 8 €, opiskelijat, eläkeläiset ja työttömät 7 €, juniorit (1-14 v.) 5 €; 5 kerran kortti 35 € (alennusryhmät 29 €, juniorit 22 €). Viikonloppuisin Kuikka kafe Suolijärven majalla on auki la ja su klo 12-17.",
     "kiosk": false,
     "restaurant": false
   },
@@ -2208,24 +2138,6 @@ const result = [
         ]
       },
       {
-        "id": "9ab75f57-2a46-4a1c-a721-5b8f46924bbd",
-        "weekday": "SATURDAY",
-        "openingTime": "16:00:00",
-        "closingTime": "19:00:00",
-        "prices": [
-          {
-            "id": "acd0d5ff-b3e3-4782-adf6-86d78f080969",
-            "priceType": "ADULT",
-            "price": 7
-          },
-          {
-            "id": "2abeac5e-e5db-47a0-a6e1-96aedf3f2d3e",
-            "priceType": "CHILD",
-            "price": 4
-          }
-        ]
-      },
-      {
         "id": "a4299e69-fc53-4f1d-aa60-73487e4e4a0f",
         "weekday": "SUNDAY",
         "openingTime": "16:00:00",
@@ -2246,7 +2158,7 @@ const result = [
     ],
     "phone": "",
     "webPage": "https://sites.google.com/view/tohlopinuimaseura",
-    "info": "Saunavuorot: ti, ke ja to klo 17.30-21.00, la klo 16-19 (lempeiden löylyjen vuoro) ja su klo 16-21 (laajempi aukioloaika 8.11.2026 alkaen). Kertamaksu 7 €, uimaseuran jäsenille 5 € ja 15-vuotiaille ja sitä nuoremmille 4 €. 5 kerran kortti 28 € (jäsenet 20 €, 15-vuotiaat ja nuoremmat 15 €). Ei suihkuja, vaatteiden vaihto uimakopissa. Saunan toiminnasta vastaa 1.7.2026 alkaen Laulujoutsen Sauna Oy.",
+    "info": "Saunavuorot: ti, ke ja to klo 17.30-21.00 sekä su klo 16-21.00. Lauantain saunavuoro poistui vuoden 2027 alusta ja uudenvuodenaattona 31.12.2026 ei ole saunavuoroa. Saunomisaika on 1,5 h ja saunaan mahtuu yli 15 saunojaa. Kertamaksu 7 €, uimaseuran jäsenille 5 € ja 15-vuotiaille ja sitä nuoremmille 4 €. 5 kerran kortti 28 € (jäsenet 20 €, 15-vuotiaat ja nuoremmat 15 €). Ei suihkuja, vaatteiden vaihto uimakopissa. Saunan toiminnasta vastaa 1.7.2026 alkaen Laulujoutsen Sauna Oy.",
     "kiosk": false,
     "restaurant": false
   },
@@ -2290,6 +2202,24 @@ const result = [
           },
           {
             "id": "06014008-1778-4df2-8b84-75f8c7c79268",
+            "priceType": "CHILD",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "1de24095-55f5-4c07-8d46-47a66ba5e7f5",
+        "weekday": "THURSDAY",
+        "openingTime": "16:00:00",
+        "closingTime": "21:00:00",
+        "prices": [
+          {
+            "id": "8f9b4bc8-62e0-45eb-8383-dc32230bae84",
+            "priceType": "ADULT",
+            "price": 10
+          },
+          {
+            "id": "ca50866e-5aa3-4963-9d06-d3b89ff305a9",
             "priceType": "CHILD",
             "price": 5
           }
@@ -2352,7 +2282,7 @@ const result = [
     ],
     "phone": "+358 44 9730899",
     "webPage": "https://www.ylojarvenavantouimarit.fi/",
-    "info": "Talven aukioloajat: ti ja ke klo 16-21 sekä pe, la ja su klo 15-21. Perjantain yleinen vuoro päättyy klo 20, mikäli vuorolla on yksityistilaisuus. Kertamaksu jäsenille 8 € ja ei-jäsenille 10 €, lapset 5 €. 10 kerran kortti jäsenille 70 € ja ei-jäsenille 90 €.",
+    "info": "Talven aukioloajat: ti, ke ja to klo 16-21 sekä pe, la ja su klo 15-21. Torstai tuli mukaan joulukuun alusta 2026 ja kolmas sauna avattiin 19.12.2026. Perjantain yleinen vuoro päättyy klo 20, mikäli vuorolla on yksityistilaisuus. Kertamaksu jäsenille 8 € ja ei-jäsenille 10 €, lapset 5 €. 10 kerran kortti jäsenille 70 € ja ei-jäsenille 90 €. Joulun ja uudenvuoden poikkeusaukiolot: to 24.12. klo 8-15, pe 25.12. suljettu, la 26.12. klo 15-21, to 31.12. klo 16-21 ja pe 1.1. klo 15-21.",
     "kiosk": true,
     "restaurant": false
   },
@@ -2542,7 +2472,7 @@ const result = [
     ],
     "phone": null,
     "webPage": "https://www.tahmelanhuvila.fi/sauna/",
-    "info": "Yleiset saunavuorot: ti klo 15-21 (sekavuoro), to klo 15-19 (sekavuoro) ja klo 19-21 (naisten vuoro) sekä su klo 14-21 (sekavuoro). Saunamaksu ti ja to 10 €, sunnuntaisin 15 €. Eläkeläisille, opiskelijoille ja työttömille alennettu hinta 8 € / 12 €. Lapset 6-12 v. 3,50 € ja alle 6 v. 0 €. Kymppikortti 80 €. Uimapuku mukaan, kaksi puulämmitteistä saunaa käytössä. Saunat ovat kiinni remontin vuoksi 9.-22.11.2026.",
+    "info": "Yleiset saunavuorot: ti klo 15-21 (sekavuoro), to klo 15-19 (sekavuoro) ja klo 19-21 (naisten vuoro) sekä su klo 14-21 (sekavuoro). Saunamaksu ti ja to 10 €, sunnuntaisin 15 €. Eläkeläisille, opiskelijoille ja työttömille alennettu hinta 8 € / 12 €. Lapset 6-12 v. 3,50 € ja alle 6 v. 0 €. Kymppikortti 80 € (alennusryhmät 70 €). Sauna-aika 1,5 h sisältää pukuhuoneajan. Torstain naisten vuoron alkaessa klo 19 myös miesten pukuhuone on naisten käytössä. Uimapuku mukaan, kaksi puulämmitteistä saunaa käytössä. Maksutavat: käteinen, kortti ja ePassi (kulttuuri).",
     "kiosk": true,
     "restaurant": false
   },
@@ -2564,7 +2494,7 @@ const result = [
           {
             "id": "36571a18-7482-4df8-b02b-4adb1a6795bb",
             "priceType": "ADULT",
-            "price": 9
+            "price": 10
           },
           {
             "id": "d1d8a34b-0d54-4ce1-838f-3c076ca23390",
@@ -2582,7 +2512,7 @@ const result = [
           {
             "id": "41f89f4c-0cc5-4ca3-9818-507bd63b24f7",
             "priceType": "ADULT",
-            "price": 9
+            "price": 10
           },
           {
             "id": "c0b7fdb7-4001-4462-a94d-8dab285330c1",
@@ -2600,7 +2530,7 @@ const result = [
           {
             "id": "cfea7d6e-4af0-45fb-a4ff-5258a486e773",
             "priceType": "ADULT",
-            "price": 9
+            "price": 10
           },
           {
             "id": "b9a1cd42-2dfc-498b-8eb5-137e1f876173",
@@ -2618,7 +2548,7 @@ const result = [
           {
             "id": "82184f72-ff75-4d23-879c-dde2fa2d7a8e",
             "priceType": "ADULT",
-            "price": 9
+            "price": 10
           },
           {
             "id": "4caea64f-92e2-4441-b1aa-3cc2b2efe184",
@@ -2630,7 +2560,7 @@ const result = [
     ],
     "phone": "044-5400882",
     "webPage": "https://www.hameenkyrontalviuimarit.fi/",
-    "info": "Yleiset saunavuorot: ma, ke ja pe klo 15.30-20.30 (tavallinen sauna ja savusauna) sekä la klo 14-17.30 (tavallinen sauna, kuun ensimmäisenä lauantaina myös savusauna). Savusaunassa on tiukemmat löylyt kaksi ensimmäistä tuntia. Kertamaksu 9 €, lapset 10-16 v. 2 € ja alle 10-vuotiaat ilmaiseksi. 10 kerran lippukortti 75 €. Takkatuvan kassa sulkeutuu ma, ke ja pe klo 20 ja la klo 17. Karttahakuun kannattaa laittaa Kauhtuan sauna.",
+    "info": "Yleiset saunavuorot: ma, ke ja pe klo 15.30-20.30 (tavallinen sauna ja savusauna) sekä la klo 14-17.30 (tavallinen sauna, kuun ensimmäisenä lauantaina myös savusauna). Savusaunassa on tiukemmat löylyt kaksi ensimmäistä tuntia. Kertamaksu 10 €, lapset 10-16 v. 2 € ja alle 10-vuotiaat ilmaiseksi. 10 kerran lippukortti 85 € ja vuosikortti jäsenille 330 € (hinnat 1.1.2027 alkaen). Takkatuvan kassa sulkeutuu ma, ke ja pe klo 20 ja la klo 17. Joulun aika: ke 23.12. klo 15.30-20.30, to 24.12. tavallinen sauna klo 10-14, pe 25.12. ja la 26.12. suljettu, pe 1.1. suljettu ja ke 6.1. avoinna normaalisti. Karttahakuun kannattaa laittaa Kauhtuan sauna.",
     "kiosk": false,
     "restaurant": false
   },
@@ -2709,9 +2639,9 @@ const result = [
         ]
       }
     ],
-    "phone": "",
+    "phone": "040 512 7009",
     "webPage": "https://apianavantouimarit.fi/",
-    "info": "Sauna on 27.9.2026 alkaen jälleen avoinna tiistaisin, torstaisin, perjantaisin, lauantaisin ja sunnuntaisin. Kertamaksu ei-jäsenille 8 € ja jäsenille 4 €. Alle 13-vuotiaat pääsevät vanhempien seurassa ilmaiseksi. Kertamaksuissa ei käy käteinen eikä paperiset liikuntasetelit. Pysäköintialueen osoite on Urheilukatu 16-18, sauna löytyy mäen juuresta Apian uimarannalta.",
+    "info": "Sauna on 27.9.2026 alkaen jälleen avoinna tiistaisin, torstaisin, perjantaisin, lauantaisin ja sunnuntaisin. Kertamaksu ei-jäsenille 8 € ja jäsenille 4 €; 10 kerran lippuvihko 75 € ei-jäsenille ja 38 € jäsenille, kausikortit 60 € (syyskausi) ja 80 € (kevätkausi) vain jäsenille, vuosijäsenmaksu 25 €. Alle 13-vuotiaat pääsevät vanhempien seurassa ilmaiseksi. Kertamaksuissa ei käy käteinen eikä paperiset liikuntasetelit. Pysäköintialueen osoite on Urheilukatu 16-18, sauna löytyy mäen juuresta Apian uimarannalta. Kevätkauden lippuvihkojen ja kausikorttien lipunmyynti saunalla 3.1.2027, ja vuoden 2027 alusta Sportia ei enää vastaanota käteismaksuja.",
     "kiosk": false,
     "restaurant": false
   },
@@ -3100,7 +3030,7 @@ const result = [
     ],
     "phone": "041 3276 983",
     "webPage": "https://lempeesauna.fi/sauna/",
-    "info": "Yleinen sauna Pyhäjärven rannalla Lempäälän Mäyriässä. Kaksi maisemasaunaa (Kajo ja Korpi), lämmin- ja kylmäallas sekä uinti järvessä laiturilta ympäri vuoden. Sauna- ja allasalue suljetaan 15 min ennen sulkeutumista. Saunat ovat yhteiset miehille ja naisille, uima-asun käyttö on pakollista. Sauna-aika on 1,5 tuntia, saunat toimivat ilman ajanvarausta. Kertaliput myydään saunan kassalta: aikuinen ma-pe 13 € ja la-su 15 €, lapsi alle 12 v. 9 €, eläkeläisille, opiskelijoille ja varusmiehille -10 %. 10 kerran sarjalippu 109 €. Maksutapoina käyvät pankkikortti ja yleisimmät hyvinvointi- ja liikuntaedut.",
+    "info": "Yleinen sauna Pyhäjärven rannalla Lempäälän Mäyriässä. Kaksi maisemasaunaa (Kajo ja Korpi), lämmin- ja kylmäallas sekä uinti järvessä laiturilta ympäri vuoden. Sauna- ja allasalue suljetaan 15 min ennen sulkeutumista. Saunat ovat yhteiset miehille ja naisille, uima-asun käyttö on pakollista. Sauna-aika on 1,5 tuntia, saunat toimivat ilman ajanvarausta. Kertaliput myydään saunan kassalta: aikuinen ma-pe 13 € ja la-su 15 €, lapsi alle 12 v. 9 €, eläkeläisille, opiskelijoille ja varusmiehille -10 %. 10 kerran sarjalippu 109 €. Maksutapoina käyvät pankkikortti ja yleisimmät hyvinvointi- ja liikuntaedut. Uikkari- ja pyyhevuokra 5 €, yhdessä 8 €. Joulukuun poikkeusaukiolot: 6.12. klo 12-22, 24.12. klo 8-14, 25.12. klo 15-22, 26.12. klo 12-22, 31.12. klo 15-22 ja 1.1. klo 15-22.",
     "kiosk": true,
     "restaurant": false,
     "isNew": true
@@ -3348,7 +3278,7 @@ const result = [
     ],
     "phone": "+358 45 7834 3303",
     "webPage": "https://rantalansaunalle.fi/",
-    "info": "Aito suomalainen saunakokemus Lempäälän ja Tampereen rajalla, avattu 5.9.2026. Aukioloajat: ma-pe klo 16-22 ja la-su klo 14-22. Lämpimän saunan lisäksi virkistävä avanto talvikaudella ja viihtyisä tuvan kahvio. Saunat toimivat ilman ajanvarausta ja yhden saunavuoron aika on 1,5 h. Kertamaksu 11 €, lapset (alle 12 v.) 6 € ja alennusryhmille (eläkeläiset, opiskelijat, vanhempainvapaa, varusmiehet) -10 %. Sarjakortit: 3 kerran kortti 30 €, 10 kerran kortti 90 €, 35 kerran kortti 290 €. Maksuvälineinä käyvät kortti, käteinen, MobilePay sekä E-passi ja Edenred.",
+    "info": "Aito suomalainen saunakokemus Lempäälän ja Tampereen rajalla, avattu 5.9.2026. Aukioloajat: ma-pe klo 16-22 ja la-su klo 14-22. Lämpimän saunan lisäksi virkistävä avanto talvikaudella ja viihtyisä tuvan kahvio. Saunat toimivat ilman ajanvarausta ja yhden saunavuoron aika on 1,5 h. Kertamaksu 11 €, lapset (alle 12 v.) 6 € ja alennusryhmille (eläkeläiset, opiskelijat, vanhempainvapaa, varusmiehet) -10 %. Sarjakortit: 3 kerran kortti 30 €, 10 kerran kortti 90 €, 35 kerran kortti 290 €. Maksuvälineinä käyvät kortti, käteinen, MobilePay sekä E-passi ja Edenred. Uudenvuoden poikkeukset: 31.12. suljettu ja 1.1. avoinna klo 16-22.",
     "kiosk": true,
     "restaurant": false,
     "isNew": true
